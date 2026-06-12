@@ -1,0 +1,8 @@
+.env
+node_modules/
+screenhoots/
+package-lock.json
+.specstory/
+.cursor/
+.vscode/
+SETUP.md
